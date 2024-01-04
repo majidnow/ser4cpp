@@ -37,6 +37,12 @@
 #ifdef B0
 #undef B0
 #endif
+#ifdef read
+#undef read
+#endif
+#ifdef write
+#undef write
+#endif
 
 namespace ser4cpp
 {
